@@ -10,7 +10,7 @@ The page is a one-page layout with anchor navigation:
 - **Stats** — a short row of headline figures.
 - **01 / About** — background and a key-facts list.
 - **02 / Stack** — the tools used (JavaScript, React, Node.js, Express, Vite, HTML/CSS, n8n, REST APIs, Git/GitHub, VS Code, Claude Code, Xero API).
-- **03 / Work** — eleven project cards. Nine link to a live Vercel deployment: Belle Ridges, Ken Hunter Steel & Engineering, Waihopai Alpaca Co., Lumen — Beauty Edit, Rotorua Landscaping, Independent Artificial Breeding Technician, Wander South, Wai-O-Tapu Poultry and Rotorua Horse School. The tenth, Invoice Automation, shows a screenshot of its n8n workflow (click to enlarge) and links to its GitHub repo instead of a live site. The eleventh, Ryder Restore, is still in progress and has no link yet. Each card's image comes from `assets/screenshots/`.
+- **03 / Work** — twelve project cards. Ten link to a live site (nine on Vercel, one on Netlify): Belle Ridges, Ken Hunter Steel & Engineering, Waihopai Alpaca Co., Lumen — Beauty Edit, Rotorua Landscaping, Independent Artificial Breeding Technician, Wander South, Wai-O-Tapu Poultry, Rotorua Horse School and Farm Assistant Onboarding (Netlify). The tenth, Invoice Automation, shows a screenshot of its n8n workflow (click to enlarge) and links to its GitHub repo instead of a live site. Ryder Restore is still in progress and has no link yet. Each card's image comes from `assets/screenshots/`.
 - **04 / Contact** — a contact form (sent through [Formspree](https://formspree.io), with an on-page thank-you message), plus email and GitHub buttons.
 
 ## Project structure
