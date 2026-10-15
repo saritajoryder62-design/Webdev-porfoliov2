@@ -9,6 +9,17 @@ links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
   toggle.setAttribute('aria-expanded', 'false');
 }));
 
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightboxImg');
+
+document.querySelectorAll('[data-lightbox]').forEach(btn => btn.addEventListener('click', () => {
+  lightboxImg.src = btn.dataset.lightbox;
+  lightboxImg.alt = btn.dataset.alt || '';
+  lightbox.showModal();
+}));
+document.getElementById('lightboxClose').addEventListener('click', () => lightbox.close());
+lightbox.addEventListener('click', (e) => { if (e.target === lightbox) lightbox.close(); });
+
 const form = document.getElementById('contactForm');
 const submitBtn = document.getElementById('cf-submit');
 const status = document.getElementById('cf-status');

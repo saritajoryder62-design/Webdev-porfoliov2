@@ -10,7 +10,7 @@ The page is a one-page layout with anchor navigation:
 - **Stats** — a short row of headline figures.
 - **01 / About** — background and a key-facts list.
 - **02 / Stack** — the tools used (JavaScript, React, Node.js, Express, Vite, HTML/CSS, n8n, REST APIs, Git/GitHub, VS Code, Claude Code, Xero API).
-- **03 / Work** — eight project cards, each linking to its live Vercel deployment: Belle Ridges, Ken Hunter Steel & Engineering, Waihopai Alpaca Co., Lumen — Beauty Edit, Rotorua Landscaping, Independent AI Technician, Wander South and Wai-O-Tapu Poultry. Each card shows a homepage screenshot from `assets/screenshots/`.
+- **03 / Work** — ten project cards. Nine link to a live Vercel deployment: Belle Ridges, Ken Hunter Steel & Engineering, Waihopai Alpaca Co., Lumen — Beauty Edit, Rotorua Landscaping, Independent AI Technician, Wander South, Wai-O-Tapu Poultry and Rotorua Horse School. The tenth, Invoice Automation, shows a screenshot of its n8n workflow (click to enlarge) and links to its GitHub repo instead of a live site. Each card's image comes from `assets/screenshots/`.
 - **04 / Contact** — a contact form (sent through [Formspree](https://formspree.io), with an on-page thank-you message), plus email and GitHub buttons.
 
 ## Project structure
@@ -45,4 +45,4 @@ npx serve .
 
 ## Known gaps
 
-- Only the desktop screenshots are used. The phone screenshots, `horse-*`, `sauna-*` and the files in `assets/logos/` are not referenced by `index.html`.
+- Only the desktop screenshots are used. The phone screenshots, `sauna-*` and the files in `assets/logos/` are not referenced by `index.html`.
