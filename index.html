@@ -159,8 +159,29 @@
     <span class="eyebrow">04 / Contact</span>
     <h2 style="margin-top:14px;">Let's Build Something</h2>
     <p>Open to junior dev and internship roles — especially in agri-tech. If you've got a problem worth solving, I'd love to talk.</p>
+    <form class="contact-form" id="contactForm" action="https://formspree.io/f/mdeayzke" method="post">
+      <div class="field">
+        <label for="cf-name">&gt; name</label>
+        <input type="text" id="cf-name" name="name" autocomplete="name" required />
+      </div>
+      <div class="field">
+        <label for="cf-email">&gt; your email</label>
+        <input type="email" id="cf-email" name="email" autocomplete="email" required />
+      </div>
+      <div class="field">
+        <label for="cf-message">&gt; message</label>
+        <textarea id="cf-message" name="message" rows="5" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-solid" id="cf-submit">Send Message ›</button>
+      <p class="form-status mono" id="cf-status" role="status" aria-live="polite"></p>
+    </form>
+    <div class="form-thanks" id="cf-thanks" role="status" tabindex="-1" hidden>
+      <span class="accent mono">&gt; message sent ✓</span>
+      <h3>Thank you!</h3>
+      <p>Your message is in. I'll be in touch soon.</p>
+    </div>
     <div class="contact-links">
-      <a href="mailto:hello@example.com" class="btn btn-solid">Email Me</a>
+      <a href="mailto:saritajoryder62@gmail.com" class="btn btn-solid">Email Me</a>
       <a href="https://github.com" class="btn btn-ghost">GitHub ›</a>
       <a href="https://linkedin.com" class="btn btn-ghost">LinkedIn ›</a>
     </div>
