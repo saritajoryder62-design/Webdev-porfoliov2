@@ -10,7 +10,7 @@ The page is a one-page layout with anchor navigation:
 - **Stats** — a short row of headline figures.
 - **01 / About** — background and a key-facts list.
 - **02 / Stack** — the tools used (JavaScript, React, Node.js, Express, Vite, HTML/CSS, n8n, REST APIs, Git/GitHub, VS Code, Claude Code, Xero API).
-- **03 / Work** — four project cards: AgriSync, Lumen — Beauty Edit, Ryder Restore and Invoice Automation.
+- **03 / Work** — eight project cards, each linking to its live Vercel deployment: Belle Ridges, Ken Hunter Steel & Engineering, Waihopai Alpaca Co., Lumen — Beauty Edit, Rotorua Landscaping, Independent AI Technician, Wander South and Wai-O-Tapu Poultry. Each card shows a homepage screenshot from `assets/screenshots/`.
 - **04 / Contact** — a contact form (sent through [Formspree](https://formspree.io), with an on-page thank-you message), plus email and GitHub buttons.
 
 ## Project structure
@@ -45,5 +45,4 @@ npx serve .
 
 ## Known gaps
 
-- The files in `assets/` are not currently referenced by `index.html`.
-- Project cards are text only and do not link to live sites or repositories.
+- Only the desktop screenshots are used. The phone screenshots, `horse-*`, `sauna-*` and the files in `assets/logos/` are not referenced by `index.html`.
