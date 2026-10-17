@@ -1,305 +1,781 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>SJ.DEV — Software Developer</title>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="css/styles.css" />
-</head>
-<body>
+  <head>
+    <script>
+      window.va =
+        window.va ||
+        function () {
+          (window.vaq = window.vaq || []).push(arguments);
+        };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
 
-<nav>
-  <div class="nav-inner">
-    <a href="#top" class="logo"><span class="accent">&gt;_</span>SJ.DEV</a>
-    <div class="nav-links" id="navLinks">
-      <a href="#about"><span class="num">01/</span> ABOUT</a>
-      <a href="#stack"><span class="num">02/</span> STACK</a>
-      <a href="#work"><span class="num">03/</span> WORK</a>
-      <a href="#contact"><span class="num">04/</span> CONTACT</a>
-      <a href="#contact" class="nav-cta">LET'S TALK</a>
-    </div>
-    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">MENU</button>
-  </div>
-</nav>
-
-<div class="wrap" id="top">
-  <header class="hero">
-    <div class="hero-grid">
-      <div class="hero-left">
-        <span class="hero-tag">&gt; Open to work · Internship or junior role</span>
-        <h1 class="name">SARITA&#8209;JO</h1>
-        <div class="role">SOFTWARE DEVELOPER</div>
-        <p class="hero-copy">
-          From dairy farms to dev tools. 10+ years managing herds, now building web apps and automation that help businesses save time and win customers: booking systems, admin dashboards, payments and more. Mission Ready student, open to work in any industry.
-        </p>
-        <div class="hero-btns">
-          <a href="#work" class="btn btn-solid">View My Work</a>
-          <a href="#contact" class="btn btn-ghost">Get In Touch ›</a>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SJ.DEV — Software Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="nav-inner">
+        <a href="#top" class="logo"><span class="accent">&gt;_</span>SJ.DEV</a>
+        <div class="nav-links" id="navLinks">
+          <a href="#about"><span class="num">01/</span> ABOUT</a>
+          <a href="#stack"><span class="num">02/</span> STACK</a>
+          <a href="#work"><span class="num">03/</span> WORK</a>
+          <a href="#contact"><span class="num">04/</span> CONTACT</a>
+          <a href="#contact" class="nav-cta">LET'S TALK</a>
         </div>
-        <div class="hero-loc mono"><span class="accent">◉</span>NGAKURU // ROTORUA, NZ // GMT+13</div>
-      </div>
-
-      <div class="terminal" role="img" aria-label="Terminal window showing a whoami command describing Sarita-Jo as a software developer">
-        <div class="term-bar">
-          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
-          <span class="term-title">sarita-jo@ngakuru:~</span>
-        </div>
-        <div class="term-body">
-          <div class="line"><span class="prompt">$</span> <span class="cmd">whoami</span></div>
-          <div class="line"><span class="out">&gt;</span> sarita-jo — software developer</div>
-          <div class="line"><span class="prompt">$</span> <span class="cmd">cat ./background.txt</span></div>
-          <div class="line"><span class="out">&gt;</span> 10+ yrs dairy farming → dev</div>
-          <div class="line"><span class="out">&gt;</span> certified artificial breeding technician (LIC / CRV)</div>
-          <div class="line"><span class="prompt">$</span> <span class="cmd">./deploy --stack</span></div>
-          <div class="line"><span class="out">&gt;</span> react · node · express ✓</div>
-          <div class="line"><span class="out">&gt;</span> automation · n8n · apis ✓</div>
-          <div class="line"><span class="out">&gt;</span> status: LEARNING &amp; BUILDING<span class="cursor"></span></div>
-        </div>
-      </div>
-    </div>
-  </header>
-</div>
-
-<div class="stats">
-  <div class="wrap">
-    <div class="stats-grid">
-      <div class="stat"><div class="num">10+</div><div class="lbl">Years Grit</div></div>
-      <div class="stat"><div class="num">11</div><div class="lbl">Projects Built</div></div>
-      <div class="stat"><div class="num">2</div><div class="lbl">Businesses Run</div></div>
-      <div class="stat"><div class="num">AKL</div><div class="lbl">Aotearoa, NZ</div></div>
-    </div>
-  </div>
-</div>
-
-<div class="wrap">
-  <section class="block" id="about">
-    <div class="sec-head">
-      <span class="eyebrow">01 / About</span>
-      <h2>The Pivot</h2>
-    </div>
-    <div class="about-grid">
-      <div class="about-copy">
-        <p>I spent over a decade in <strong>dairy farming</strong> — herd manager, contract milker, sharemilker, and a certified artificial breeding technician through LIC and CRV Ambreed. Systems thinking, early mornings, and problems that don't wait.</p>
-        <p>I'm now a career changer studying at <strong>Mission Ready</strong>. I've passed <strong>Level 4 in Advanced Software Development (AI-powered)</strong> and I'm part-way through <strong>Level 5</strong>, studying part-time in evening classes. I build with React and JavaScript, stand up Node/Express back ends and wire up self-hosted automation. I also run <strong>Ryder Restore</strong>, a mobile wood-fired sauna business across the central North Island, which is still in progress. My <strong>10-week internship placement</strong> starts at the end of November.</p>
-        <p>I'm looking for a <strong>junior developer role</strong>, or an <strong>internship</strong> if a job isn't available right now. I'm open to any industry. What I care about most is helping businesses with practical tools: booking systems, admin dashboards, payments and automation. My farming background means I know how small businesses really work.</p>
-        <p>I've been <strong>self-employed for the past 10 years</strong>, so I understand the ins and outs of running a business: startup, hiring staff, business logistics, working with contractors and employees, managing stakeholders, and production management. I know what a business needs from its software because I've been the one relying on it.</p>
-        <p>I have a strong interest in learning more and building more with <strong>AI tools</strong> and in developing products. Long term, I want to be an <strong>AI product engineer</strong>. I'm a fast learner with good communication skills. I think for myself, use my initiative, work to deadlines, and I'm honest and hardworking.</p>
-      </div>
-      <div class="about-list">
-        <div class="row"><span class="k">location</span><span class="v">Ngakuru, Rotorua</span></div>
-        <div class="row"><span class="k">focus</span><span class="v">Full-stack web dev</span></div>
-        <div class="row"><span class="k">training</span><span class="v">Mission Ready, Level 5 (part-time)</span></div>
-        <div class="row"><span class="k">environment</span><span class="v">VS Code · Claude Code</span></div>
-        <div class="row"><span class="k">experience</span><span class="v">10 yrs self-employed</span></div>
-        <div class="row"><span class="k">also</span><span class="v">Founder, Ryder Restore</span></div>
-        <div class="row"><span class="k">looking for</span><span class="v">Junior role or internship</span></div>
-        <div class="row"><span class="k">goal</span><span class="v">AI product engineer</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="block" id="stack">
-    <div class="sec-head">
-      <span class="eyebrow">02 / Stack</span>
-      <h2>Tools I Build With</h2>
-    </div>
-    <div class="stack-grid">
-      <div class="chip">JavaScript</div>
-      <div class="chip">React</div>
-      <div class="chip">Node.js</div>
-      <div class="chip">Express</div>
-      <div class="chip">Vite</div>
-      <div class="chip">HTML / CSS</div>
-      <div class="chip">n8n</div>
-      <div class="chip">REST APIs</div>
-      <div class="chip">Git / GitHub</div>
-      <div class="chip">VS Code</div>
-      <div class="chip">Claude Code</div>
-      <div class="chip">Xero API</div>
-    </div>
-  </section>
-
-  <section class="block" id="work">
-    <div class="sec-head">
-      <span class="eyebrow">03 / Work</span>
-      <h2>Selected Projects</h2>
-    </div>
-    <div class="work-grid">
-      <div class="card">
-        <a href="https://fashion-model-photography-portfolio.vercel.app/" class="card-img" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-          <img src="assets/screenshots/fashion-desktop.jpg" alt="" loading="lazy" />
-        </a>
-        <span class="idx">// 01</span>
-        <h3>Belle Ridges</h3>
-        <p>Portfolio site for an Auckland fashion and model photography studio — editorial, lookbook and portfolio work.</p>
-        <div class="tags"><span class="tag">Photography</span><span class="tag">Portfolio</span></div>
-        <a href="https://fashion-model-photography-portfolio.vercel.app/" class="card-link" target="_blank" rel="noopener noreferrer">View live site ›<span class="sr-only"> — Belle Ridges</span></a>
-      </div>
-      <div class="card">
-        <a href="https://ken-hunter-steel.vercel.app/" class="card-img" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-          <img src="assets/screenshots/hunter-desktop.jpg" alt="" loading="lazy" />
-        </a>
-        <span class="idx">// 02</span>
-        <h3>Ken Hunter Steel &amp; Engineering</h3>
-        <p>Business site for a Rotorua steel engineer and custom trailer builder. Visitors can use an online booking form to schedule a call and ask the owner about potential projects.</p>
-        <div class="tags"><span class="tag">Booking form</span><span class="tag">Trades</span></div>
-        <a href="https://ken-hunter-steel.vercel.app/" class="card-link" target="_blank" rel="noopener noreferrer">View live site ›<span class="sr-only"> — Ken Hunter Steel &amp; Engineering</span></a>
-      </div>
-      <div class="card">
-        <a href="https://alpaca-sable.vercel.app/" class="card-img" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-          <img src="assets/screenshots/alpaca-desktop.jpg" alt="" loading="lazy" />
-        </a>
-        <span class="idx">// 03</span>
-        <h3>Waihopai Alpaca Co.</h3>
-        <p>Storefront-style site for a small Southland farm selling hand-finished alpaca hats, gloves, scarves, socks and slippers.</p>
-        <div class="tags"><span class="tag">Retail</span><span class="tag">Farm</span></div>
-        <a href="https://alpaca-sable.vercel.app/" class="card-link" target="_blank" rel="noopener noreferrer">View live site ›<span class="sr-only"> — Waihopai Alpaca Co.</span></a>
-      </div>
-      <div class="card">
-        <a href="https://lumenbeauty.vercel.app/" class="card-img" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-          <img src="assets/screenshots/beauty-desktop.jpg" alt="" loading="lazy" />
-        </a>
-        <span class="idx">// 04</span>
-        <h3>Lumen — Beauty Edit</h3>
-        <p>A product-showcase page built with React and Vite. It extracts JSON data from selected sources and renders it on its own page, with links through to the original websites.</p>
-        <div class="tags"><span class="tag">React</span><span class="tag">Vite</span><span class="tag">JSON</span></div>
-        <a href="https://lumenbeauty.vercel.app/" class="card-link" target="_blank" rel="noopener noreferrer">View live site ›<span class="sr-only"> — Lumen — Beauty Edit</span></a>
-      </div>
-      <div class="card">
-        <a href="https://rotorua-lanscape.vercel.app/" class="card-img" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-          <img src="assets/screenshots/landscaping-desktop.jpg" alt="" loading="lazy" />
-        </a>
-        <span class="idx">// 05</span>
-        <h3>Rotorua Landscaping</h3>
-        <p>Site for a Rotorua and Bay of Plenty landscaper: garden design, hardscaping, lawn and garden care, tree work and section clearing.</p>
-        <div class="tags"><span class="tag">Services</span><span class="tag">Local business</span></div>
-        <a href="https://rotorua-lanscape.vercel.app/" class="card-link" target="_blank" rel="noopener noreferrer">View live site ›<span class="sr-only"> — Rotorua Landscaping</span></a>
-      </div>
-      <div class="card">
-        <a href="https://aitechnz.vercel.app/" class="card-img" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-          <img src="assets/screenshots/aitech-desktop.jpg" alt="" loading="lazy" />
-        </a>
-        <span class="idx">// 06</span>
-        <h3>Independent Artificial Breeding Technician</h3>
-        <p>My first project built with Claude. An online booking system for farmers interested in my services: they can book a call and answer a few questions, and the enquiry is sent straight to my email.</p>
-        <div class="tags"><span class="tag">Booking</span><span class="tag">Email</span><span class="tag">First build</span></div>
-        <a href="https://aitechnz.vercel.app/" class="card-link" target="_blank" rel="noopener noreferrer">View live site ›<span class="sr-only"> — Independent Artificial Breeding Technician</span></a>
-      </div>
-      <div class="card">
-        <a href="https://nz-adventure.vercel.app/" class="card-img" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-          <img src="assets/screenshots/wander-desktop.jpg" alt="" loading="lazy" />
-        </a>
-        <span class="idx">// 07</span>
-        <h3>Wander South</h3>
-        <p>A quiet travel journal of the South Island — Aoraki / Mount Cook, Lake Tekapo and the still places of the Southern Alps.</p>
-        <div class="tags"><span class="tag">Travel</span><span class="tag">Editorial</span></div>
-        <a href="https://nz-adventure.vercel.app/" class="card-link" target="_blank" rel="noopener noreferrer">View live site ›<span class="sr-only"> — Wander South</span></a>
-      </div>
-      <div class="card">
-        <a href="https://eggshop-7tye90hmw-sarita-s-projects1.vercel.app/" class="card-img" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-          <img src="assets/screenshots/eggshop-desktop.jpg" alt="" loading="lazy" />
-        </a>
-        <span class="idx">// 08</span>
-        <h3>Wai-O-Tapu Poultry</h3>
-        <p>Shop for a poultry farm south of Rotorua selling fresh eggs and chicks. The owner has an admin dashboard to upload products that render on the shop screen, and authentication stops bots from adding items to the cart.</p>
-        <div class="tags"><span class="tag">Admin dashboard</span><span class="tag">Auth</span><span class="tag">Retail</span></div>
-        <a href="https://eggshop-7tye90hmw-sarita-s-projects1.vercel.app/" class="card-link" target="_blank" rel="noopener noreferrer">View live site ›<span class="sr-only"> — Wai-O-Tapu Poultry</span></a>
-      </div>
-      <div class="card">
-        <a href="https://horse-riding-blond.vercel.app/" class="card-img" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-          <img src="assets/screenshots/horse-desktop.jpg" alt="" loading="lazy" />
-        </a>
-        <span class="idx">// 09</span>
-        <h3>Rotorua Horse School</h3>
-        <p>Site for a Hamurana Road riding school offering group or private horse riding lessons for all ages and levels.</p>
-        <div class="tags"><span class="tag">Lessons</span><span class="tag">Local business</span></div>
-        <a href="https://horse-riding-blond.vercel.app/" class="card-link" target="_blank" rel="noopener noreferrer">View live site ›<span class="sr-only"> — Rotorua Horse School</span></a>
-      </div>
-      <div class="card">
-        <button type="button" class="card-img card-img--contain card-img--zoom" data-lightbox="assets/screenshots/invoice-workflow.png" data-alt="n8n workflow: Gmail trigger, parse email headers, check attachment, find or create a Xero contact, create a draft invoice, then upload the attachment" aria-label="Enlarge Invoice Automation workflow screenshot">
-          <img src="assets/screenshots/invoice-workflow.png" alt="n8n workflow: Gmail trigger, parse email headers, check attachment, find or create a Xero contact, create a draft invoice, then upload the attachment" loading="lazy" />
-          <span class="zoom-hint mono" aria-hidden="true">Click to enlarge</span>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+        >
+          MENU
         </button>
-        <span class="idx">// 10</span>
-        <h3>Invoice Automation</h3>
-        <p>Self-hosted n8n workflow that pulls invoices from Gmail and pushes them into Xero — removing manual data entry from the books.</p>
-        <div class="tags"><span class="tag">n8n</span><span class="tag">Gmail</span><span class="tag">Xero</span></div>
-        <a href="https://github.com/saritajoryder62-design/N8n-gmail-xero/tree/master/n8nmcp" class="card-link" target="_blank" rel="noopener noreferrer">View on GitHub ›<span class="sr-only"> — Invoice Automation</span></a>
       </div>
-      <div class="card">
-        <div class="card-img">
-          <img src="assets/screenshots/sauna-desktop.jpg" alt="Ryder Restore mobile sauna website homepage" loading="lazy" />
+    </nav>
+
+    <div class="wrap" id="top">
+      <header class="hero">
+        <div class="hero-grid">
+          <div class="hero-left">
+            <span class="hero-tag"
+              >&gt; Open to work · Internship or junior role</span
+            >
+            <h1 class="name">SARITA&#8209;JO</h1>
+            <div class="role">SOFTWARE DEVELOPER</div>
+            <p class="hero-copy">
+              From dairy farms to dev tools. 10+ years managing herds, then 10
+              years running my own business. Now I build AI-assisted tools and
+              automations for businesses: chatbots built with Claude, booking
+              systems, admin dashboards, payments and workflow automation.
+              Mission Ready student, open to work in any industry.
+            </p>
+            <div class="hero-btns">
+              <a href="#work" class="btn btn-solid">View My Work</a>
+              <a href="#contact" class="btn btn-ghost">Get In Touch ›</a>
+            </div>
+            <div class="hero-loc mono">
+              <span class="accent">◉</span>NGAKURU // ROTORUA, NZ // GMT+13
+            </div>
+          </div>
+
+          <div
+            class="terminal"
+            role="img"
+            aria-label="Terminal window showing a whoami command describing Sarita-Jo as a software developer"
+          >
+            <div class="term-bar">
+              <span class="dot r"></span><span class="dot y"></span
+              ><span class="dot g"></span>
+              <span class="term-title">sarita-jo@ngakuru:~</span>
+            </div>
+            <div class="term-body">
+              <div class="line">
+                <span class="prompt">$</span> <span class="cmd">whoami</span>
+              </div>
+              <div class="line">
+                <span class="out">&gt;</span> sarita-jo — software developer
+              </div>
+              <div class="line">
+                <span class="prompt">$</span>
+                <span class="cmd">cat ./background.txt</span>
+              </div>
+              <div class="line">
+                <span class="out">&gt;</span> 10+ yrs dairy farming → dev
+              </div>
+              <div class="line">
+                <span class="out">&gt;</span> certified artificial breeding
+                technician (LIC / CRV)
+              </div>
+              <div class="line">
+                <span class="prompt">$</span>
+                <span class="cmd">./deploy --stack</span>
+              </div>
+              <div class="line">
+                <span class="out">&gt;</span> react · node · express ✓
+              </div>
+              <div class="line">
+                <span class="out">&gt;</span> automation · n8n · apis ✓
+              </div>
+              <div class="line">
+                <span class="out">&gt;</span> status: LEARNING &amp;
+                BUILDING<span class="cursor"></span>
+              </div>
+            </div>
+          </div>
         </div>
-        <span class="idx">// 11</span>
-        <h3>Ryder Restore</h3>
-        <p>Booking site for my mobile wood-fired sauna business, in progress and launching while the sauna is being built. It has an admin dashboard to open and close time slots and an integrated Stripe payment portal.</p>
-        <div class="tags"><span class="tag">In progress</span><span class="tag">Stripe</span><span class="tag">Admin dashboard</span></div>
-      </div>
-      <div class="card">
-        <a href="https://jocular-sprite-c84861.netlify.app/" class="card-img" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-          <img src="assets/screenshots/onboarding-desktop.jpg" alt="" loading="lazy" />
-        </a>
-        <span class="idx">// 12</span>
-        <h3>Farm Assistant Onboarding</h3>
-        <p>A static page built for a real dairy farm business, showing prospective staff what a farm assistant job is really like. It has an integrated AI chat assistant that answers their questions, a language selector, a booking option and a short questionnaire. Built with Claude and deployed on Netlify.</p>
-        <div class="tags"><span class="tag">Claude</span><span class="tag">AI chatbot</span><span class="tag">Netlify</span></div>
-        <a href="https://jocular-sprite-c84861.netlify.app/" class="card-link" target="_blank" rel="noopener noreferrer">View live site ›<span class="sr-only"> — Farm Assistant Onboarding</span></a>
+      </header>
+    </div>
+
+    <div class="stats">
+      <div class="wrap">
+        <div class="stats-grid">
+          <div class="stat">
+            <div class="num">10+</div>
+            <div class="lbl">Years Grit</div>
+          </div>
+          <div class="stat">
+            <div class="num">11</div>
+            <div class="lbl">Projects Built</div>
+          </div>
+          <div class="stat">
+            <div class="num">2</div>
+            <div class="lbl">Businesses Run</div>
+          </div>
+          <div class="stat">
+            <div class="num">ROT</div>
+            <div class="lbl">Rotorua, NZ</div>
+          </div>
+        </div>
       </div>
     </div>
-  </section>
-</div>
 
-<div class="contact" id="contact">
-  <div class="wrap">
-    <span class="eyebrow">04 / Contact</span>
-    <h2 style="margin-top:14px;">Let's Build Something</h2>
-    <p>Open to junior developer roles and internships in any industry. I have a 10-week internship placement starting at the end of November. If you have a business problem worth solving, I'd love to talk.</p>
-    <form class="contact-form" id="contactForm" action="https://formspree.io/f/mdeayzke" method="post">
-      <div class="field">
-        <label for="cf-name">&gt; name</label>
-        <input type="text" id="cf-name" name="name" autocomplete="name" required />
-      </div>
-      <div class="field">
-        <label for="cf-email">&gt; your email</label>
-        <input type="email" id="cf-email" name="email" autocomplete="email" required />
-      </div>
-      <div class="field">
-        <label for="cf-message">&gt; message</label>
-        <textarea id="cf-message" name="message" rows="5" required></textarea>
-      </div>
-      <button type="submit" class="btn btn-solid" id="cf-submit">Send Message ›</button>
-      <p class="form-status mono" id="cf-status" role="status" aria-live="polite"></p>
-    </form>
-    <div class="form-thanks" id="cf-thanks" role="status" tabindex="-1" hidden>
-      <span class="accent mono">&gt; message sent ✓</span>
-      <h3>Thank you!</h3>
-      <p>Your message is in. I'll be in touch soon.</p>
+    <div class="wrap">
+      <section class="block" id="about">
+        <div class="sec-head">
+          <span class="eyebrow">01 / About</span>
+          <h2>The Pivot</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>
+              I spent over a decade in <strong>dairy farming</strong> — herd
+              manager, contract milker, sharemilker, and a certified artificial
+              breeding technician through LIC and CRV Ambreed. Systems thinking,
+              early mornings, and problems that don't wait.
+            </p>
+            <p>
+              I'm now a career changer studying at
+              <strong>Mission Ready</strong>. I've passed
+              <strong
+                >Level 4 in Advanced Software Development (AI-powered)</strong
+              >
+              and I'm part-way through <strong>Level 5</strong>, studying
+              part-time in evening classes. I build with React and JavaScript,
+              stand up Node/Express back ends and wire up self-hosted
+              automation. I also run <strong>Ryder Restore</strong>, a mobile
+              wood-fired sauna business across the central North Island, which
+              is still in progress. My
+              <strong>10-week internship placement</strong> starts at the end of
+              November.
+            </p>
+            <p>
+              I'm looking for a <strong>junior developer role</strong>, or an
+              <strong>internship</strong> if a job isn't available right now.
+              I'm open to any industry. What I care about most is helping
+              businesses with practical tools: booking systems, admin
+              dashboards, payments and automation. My farming background means I
+              know how small businesses really work.
+            </p>
+            <p>
+              I've been <strong>self-employed for the past 10 years</strong>, so
+              I understand the ins and outs of running a business: startup,
+              hiring staff, business logistics, working with contractors and
+              employees, managing stakeholders, and production management. I
+              know what a business needs from its software because I've been the
+              one relying on it.
+            </p>
+            <p>
+              I have a strong interest in learning more and building more with
+              <strong>AI tools</strong> and in developing products. Long term, I
+              want to be an <strong>AI product engineer</strong>. I'm a fast
+              learner with good communication skills. I think for myself, use my
+              initiative, work to deadlines, and I'm honest and hardworking.
+            </p>
+          </div>
+          <div class="about-list">
+            <div class="row">
+              <span class="k">location</span
+              ><span class="v">Ngakuru, Rotorua</span>
+            </div>
+            <div class="row">
+              <span class="k">focus</span
+              ><span class="v">Full-stack web dev</span>
+            </div>
+            <div class="row">
+              <span class="k">training</span
+              ><span class="v">Mission Ready, Level 5 (part-time)</span>
+            </div>
+            <div class="row">
+              <span class="k">environment</span
+              ><span class="v">VS Code · Claude Code</span>
+            </div>
+            <div class="row">
+              <span class="k">experience</span
+              ><span class="v">10 yrs self-employed</span>
+            </div>
+            <div class="row">
+              <span class="k">also</span
+              ><span class="v">Founder, Ryder Restore</span>
+            </div>
+            <div class="row">
+              <span class="k">looking for</span
+              ><span class="v">Junior role or internship</span>
+            </div>
+            <div class="row">
+              <span class="k">goal</span
+              ><span class="v">AI product engineer</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="block" id="stack">
+        <div class="sec-head">
+          <span class="eyebrow">02 / Stack</span>
+          <h2>Tools I Build With</h2>
+        </div>
+        <div class="stack-grid">
+          <div class="chip">JavaScript</div>
+          <div class="chip">React</div>
+          <div class="chip">Node.js</div>
+          <div class="chip">Express</div>
+          <div class="chip">Vite</div>
+          <div class="chip">HTML / CSS</div>
+          <div class="chip">Claude API</div>
+          <div class="chip">AI Chatbots</div>
+          <div class="chip">n8n</div>
+          <div class="chip">REST APIs</div>
+          <div class="chip">Git / GitHub</div>
+          <div class="chip">VS Code</div>
+          <div class="chip">Claude Code</div>
+          <div class="chip">Xero API</div>
+        </div>
+      </section>
+
+      <section class="block" id="work">
+        <div class="sec-head">
+          <span class="eyebrow">03 / Work</span>
+          <h2>Selected Projects</h2>
+        </div>
+        <div class="work-grid">
+          <div class="card">
+            <a
+              href="https://jocular-sprite-c84861.netlify.app/"
+              class="card-img"
+              target="_blank"
+              rel="noopener noreferrer"
+              tabindex="-1"
+              aria-hidden="true"
+            >
+              <img
+                src="assets/screenshots/onboarding-desktop.jpg"
+                alt=""
+                loading="lazy"
+              />
+            </a>
+            <span class="idx">// 01</span>
+            <h3>Farm Assistant Onboarding</h3>
+            <p>
+              Built for a real dairy farm business so the team stops repeating
+              itself. New staff get a clear induction, a plain-English job
+              description and resources for entering the dairy industry, in
+              their choice of language so they understand what's expected of
+              them. An integrated AI chat assistant, powered by Anthropic's
+              Claude API, answers their questions. The API key is kept
+              server-side in Netlify environment variables, never in the
+              browser. Built with Claude and deployed on Netlify.
+            </p>
+            <div class="tags">
+              <span class="tag">Claude</span><span class="tag">AI chatbot</span
+              ><span class="tag">Netlify</span>
+            </div>
+            <a
+              href="https://jocular-sprite-c84861.netlify.app/"
+              class="card-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View live site ›<span class="sr-only">
+                — Farm Assistant Onboarding</span
+              ></a
+            >
+          </div>
+          <div class="card">
+            <button
+              type="button"
+              class="card-img card-img--contain card-img--zoom"
+              data-lightbox="assets/screenshots/invoice-workflow.png"
+              data-alt="n8n workflow: Gmail trigger, parse email headers, check attachment, find or create a Xero contact, create a draft invoice, then upload the attachment"
+              aria-label="Enlarge Invoice Automation workflow screenshot"
+            >
+              <img
+                src="assets/screenshots/invoice-workflow.png"
+                alt="n8n workflow: Gmail trigger, parse email headers, check attachment, find or create a Xero contact, create a draft invoice, then upload the attachment"
+                loading="lazy"
+              />
+              <span class="zoom-hint mono" aria-hidden="true"
+                >Click to enlarge</span
+              >
+            </button>
+            <span class="idx">// 02</span>
+            <h3>Invoice Automation</h3>
+            <p>
+              Self-hosted n8n workflow that pulls invoices from Gmail and pushes
+              them into Xero — removing manual data entry from the books.
+            </p>
+            <div class="tags">
+              <span class="tag">n8n</span><span class="tag">Gmail</span
+              ><span class="tag">Xero</span>
+            </div>
+            <a
+              href="https://github.com/saritajoryder62-design/N8n-gmail-xero/tree/master/n8nmcp"
+              class="card-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View on GitHub ›<span class="sr-only">
+                — Invoice Automation</span
+              ></a
+            >
+          </div>
+          <div class="card">
+            <a
+              href="https://aitechnz.vercel.app/"
+              class="card-img"
+              target="_blank"
+              rel="noopener noreferrer"
+              tabindex="-1"
+              aria-hidden="true"
+            >
+              <img
+                src="assets/screenshots/aitech-desktop.jpg"
+                alt=""
+                loading="lazy"
+              />
+            </a>
+            <span class="idx">// 03</span>
+            <h3>Independent Artificial Breeding Technician</h3>
+            <p>
+              My first project built with Claude. An online booking system for
+              farmers interested in my services: they can book a call and answer
+              a few questions, and the enquiry is sent straight to my email.
+            </p>
+            <div class="tags">
+              <span class="tag">Booking</span><span class="tag">Email</span
+              ><span class="tag">First build</span>
+            </div>
+            <a
+              href="https://aitechnz.vercel.app/"
+              class="card-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View live site ›<span class="sr-only">
+                — Independent Artificial Breeding Technician</span
+              ></a
+            >
+          </div>
+          <div class="card">
+            <a
+              href="https://fashion-model-photography-portfolio.vercel.app/"
+              class="card-img"
+              target="_blank"
+              rel="noopener noreferrer"
+              tabindex="-1"
+              aria-hidden="true"
+            >
+              <img
+                src="assets/screenshots/fashion-desktop.jpg"
+                alt=""
+                loading="lazy"
+              />
+            </a>
+            <span class="idx">// 04</span>
+            <h3>Belle Ridges</h3>
+            <p>
+              Portfolio site for an Auckland fashion and model photography
+              studio — editorial, lookbook and portfolio work.
+            </p>
+            <div class="tags">
+              <span class="tag">Photography</span
+              ><span class="tag">Portfolio</span>
+            </div>
+            <a
+              href="https://fashion-model-photography-portfolio.vercel.app/"
+              class="card-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View live site ›<span class="sr-only"> — Belle Ridges</span></a
+            >
+          </div>
+          <div class="card">
+            <a
+              href="https://ken-hunter-steel.vercel.app/"
+              class="card-img"
+              target="_blank"
+              rel="noopener noreferrer"
+              tabindex="-1"
+              aria-hidden="true"
+            >
+              <img
+                src="assets/screenshots/hunter-desktop.jpg"
+                alt=""
+                loading="lazy"
+              />
+            </a>
+            <span class="idx">// 05</span>
+            <h3>Ken Hunter Steel &amp; Engineering</h3>
+            <p>
+              Business site for a Rotorua steel engineer and custom trailer
+              builder. Visitors can use an online booking form to schedule a
+              call and ask the owner about potential projects.
+            </p>
+            <div class="tags">
+              <span class="tag">Booking form</span
+              ><span class="tag">Trades</span>
+            </div>
+            <a
+              href="https://ken-hunter-steel.vercel.app/"
+              class="card-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View live site ›<span class="sr-only">
+                — Ken Hunter Steel &amp; Engineering</span
+              ></a
+            >
+          </div>
+          <div class="card">
+            <a
+              href="https://alpaca-sable.vercel.app/"
+              class="card-img"
+              target="_blank"
+              rel="noopener noreferrer"
+              tabindex="-1"
+              aria-hidden="true"
+            >
+              <img
+                src="assets/screenshots/alpaca-desktop.jpg"
+                alt=""
+                loading="lazy"
+              />
+            </a>
+            <span class="idx">// 06</span>
+            <h3>Waihopai Alpaca Co.</h3>
+            <p>
+              Storefront-style site for a small Southland farm selling
+              hand-finished alpaca hats, gloves, scarves, socks and slippers.
+            </p>
+            <div class="tags">
+              <span class="tag">Retail</span><span class="tag">Farm</span>
+            </div>
+            <a
+              href="https://alpaca-sable.vercel.app/"
+              class="card-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View live site ›<span class="sr-only">
+                — Waihopai Alpaca Co.</span
+              ></a
+            >
+          </div>
+          <div class="card">
+            <a
+              href="https://lumenbeauty.vercel.app/"
+              class="card-img"
+              target="_blank"
+              rel="noopener noreferrer"
+              tabindex="-1"
+              aria-hidden="true"
+            >
+              <img
+                src="assets/screenshots/beauty-desktop.jpg"
+                alt=""
+                loading="lazy"
+              />
+            </a>
+            <span class="idx">// 07</span>
+            <h3>Lumen — Beauty Edit</h3>
+            <p>
+              A product-showcase page built with React and Vite. It extracts
+              JSON data from selected sources and renders it on its own page,
+              with links through to the original websites.
+            </p>
+            <div class="tags">
+              <span class="tag">React</span><span class="tag">Vite</span
+              ><span class="tag">JSON</span>
+            </div>
+            <a
+              href="https://lumenbeauty.vercel.app/"
+              class="card-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View live site ›<span class="sr-only">
+                — Lumen — Beauty Edit</span
+              ></a
+            >
+          </div>
+          <div class="card">
+            <a
+              href="https://rotorua-lanscape.vercel.app/"
+              class="card-img"
+              target="_blank"
+              rel="noopener noreferrer"
+              tabindex="-1"
+              aria-hidden="true"
+            >
+              <img
+                src="assets/screenshots/landscaping-desktop.jpg"
+                alt=""
+                loading="lazy"
+              />
+            </a>
+            <span class="idx">// 08</span>
+            <h3>Rotorua Landscaping</h3>
+            <p>
+              Site for a Rotorua and Bay of Plenty landscaper: garden design,
+              hardscaping, lawn and garden care, tree work and section clearing.
+            </p>
+            <div class="tags">
+              <span class="tag">Services</span
+              ><span class="tag">Local business</span>
+            </div>
+            <a
+              href="https://rotorua-lanscape.vercel.app/"
+              class="card-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View live site ›<span class="sr-only">
+                — Rotorua Landscaping</span
+              ></a
+            >
+          </div>
+          <div class="card">
+            <a
+              href="https://nz-adventure.vercel.app/"
+              class="card-img"
+              target="_blank"
+              rel="noopener noreferrer"
+              tabindex="-1"
+              aria-hidden="true"
+            >
+              <img
+                src="assets/screenshots/wander-desktop.jpg"
+                alt=""
+                loading="lazy"
+              />
+            </a>
+            <span class="idx">// 09</span>
+            <h3>Wander South</h3>
+            <p>
+              A quiet travel journal of the South Island — Aoraki / Mount Cook,
+              Lake Tekapo and the still places of the Southern Alps.
+            </p>
+            <div class="tags">
+              <span class="tag">Travel</span><span class="tag">Editorial</span>
+            </div>
+            <a
+              href="https://nz-adventure.vercel.app/"
+              class="card-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View live site ›<span class="sr-only"> — Wander South</span></a
+            >
+          </div>
+          <div class="card">
+            <a
+              href="https://eggshop-7tye90hmw-sarita-s-projects1.vercel.app/"
+              class="card-img"
+              target="_blank"
+              rel="noopener noreferrer"
+              tabindex="-1"
+              aria-hidden="true"
+            >
+              <img
+                src="assets/screenshots/eggshop-desktop.jpg"
+                alt=""
+                loading="lazy"
+              />
+            </a>
+            <span class="idx">// 10</span>
+            <h3>Wai-O-Tapu Poultry</h3>
+            <p>
+              Shop for a poultry farm south of Rotorua selling fresh eggs and
+              chicks. The owner has an admin dashboard to upload products that
+              render on the shop screen, and authentication stops bots from
+              adding items to the cart.
+            </p>
+            <div class="tags">
+              <span class="tag">Admin dashboard</span
+              ><span class="tag">Auth</span><span class="tag">Retail</span>
+            </div>
+            <a
+              href="https://eggshop-7tye90hmw-sarita-s-projects1.vercel.app/"
+              class="card-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View live site ›<span class="sr-only">
+                — Wai-O-Tapu Poultry</span
+              ></a
+            >
+          </div>
+          <div class="card">
+            <a
+              href="https://horse-riding-blond.vercel.app/"
+              class="card-img"
+              target="_blank"
+              rel="noopener noreferrer"
+              tabindex="-1"
+              aria-hidden="true"
+            >
+              <img
+                src="assets/screenshots/horse-desktop.jpg"
+                alt=""
+                loading="lazy"
+              />
+            </a>
+            <span class="idx">// 11</span>
+            <h3>Rotorua Horse School</h3>
+            <p>
+              Site for a Hamurana Road riding school offering group or private
+              horse riding lessons for all ages and levels.
+            </p>
+            <div class="tags">
+              <span class="tag">Lessons</span
+              ><span class="tag">Local business</span>
+            </div>
+            <a
+              href="https://horse-riding-blond.vercel.app/"
+              class="card-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View live site ›<span class="sr-only">
+                — Rotorua Horse School</span
+              ></a
+            >
+          </div>
+          <div class="card">
+            <div class="card-img">
+              <img
+                src="assets/screenshots/sauna-desktop.jpg"
+                alt="Ryder Restore mobile sauna website homepage"
+                loading="lazy"
+              />
+            </div>
+            <span class="idx">// 12</span>
+            <h3>Ryder Restore</h3>
+            <p>
+              Booking site for my mobile wood-fired sauna business, in progress
+              and launching while the sauna is being built. It has an admin
+              dashboard to open and close time slots and an integrated Stripe
+              payment portal.
+            </p>
+            <div class="tags">
+              <span class="tag">In progress</span><span class="tag">Stripe</span
+              ><span class="tag">Admin dashboard</span>
+            </div>
+          </div>
+        </div>
+      </section>
     </div>
-    <div class="contact-links">
-      <a href="mailto:saritajoryder62@gmail.com" class="btn btn-solid">Email Me</a>
-      <a href="https://github.com/saritajoryder62-design" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">GitHub ›</a>
+
+    <div class="contact" id="contact">
+      <div class="wrap">
+        <span class="eyebrow">04 / Contact</span>
+        <h2 style="margin-top: 14px">Let's Build Something</h2>
+        <p>
+          Open to junior developer roles and internships in any industry. I have
+          a 10-week internship placement starting at the end of November. If you
+          have a business problem worth solving, I'd love to talk.
+        </p>
+        <form
+          class="contact-form"
+          id="contactForm"
+          action="https://formspree.io/f/mdeayzke"
+          method="post"
+        >
+          <div class="field">
+            <label for="cf-name">&gt; name</label>
+            <input
+              type="text"
+              id="cf-name"
+              name="name"
+              autocomplete="name"
+              required
+            />
+          </div>
+          <div class="field">
+            <label for="cf-email">&gt; your email</label>
+            <input
+              type="email"
+              id="cf-email"
+              name="email"
+              autocomplete="email"
+              required
+            />
+          </div>
+          <div class="field">
+            <label for="cf-message">&gt; message</label>
+            <textarea
+              id="cf-message"
+              name="message"
+              rows="5"
+              required
+            ></textarea>
+          </div>
+          <button type="submit" class="btn btn-solid" id="cf-submit">
+            Send Message ›
+          </button>
+          <p
+            class="form-status mono"
+            id="cf-status"
+            role="status"
+            aria-live="polite"
+          ></p>
+        </form>
+        <div
+          class="form-thanks"
+          id="cf-thanks"
+          role="status"
+          tabindex="-1"
+          hidden
+        >
+          <span class="accent mono">&gt; message sent ✓</span>
+          <h3>Thank you!</h3>
+          <p>Your message is in. I'll be in touch soon.</p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:saritajoryder62@gmail.com" class="btn btn-solid"
+            >Email Me</a
+          >
+          <a
+            href="https://github.com/saritajoryder62-design"
+            class="btn btn-ghost"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub ›</a
+          >
+        </div>
+      </div>
     </div>
-  </div>
-</div>
 
-<footer>
-  <div class="wrap">
-    <div class="foot-inner">
-      <span>&gt;_ SJ.DEV // 2026</span>
-      <span>Built with plain HTML, CSS &amp; a bit of grit</span>
-    </div>
-  </div>
-</footer>
+    <footer>
+      <div class="wrap">
+        <div class="foot-inner">
+          <span>&gt;_ SJ.DEV // 2026</span>
+          <span>Built with plain HTML, CSS &amp; a bit of grit</span>
+        </div>
+      </div>
+    </footer>
 
-<dialog class="lightbox" id="lightbox" aria-label="Enlarged screenshot">
-  <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">CLOSE ✕</button>
-  <div class="lightbox-scroll"><img id="lightboxImg" src="" alt="" /></div>
-</dialog>
+    <dialog class="lightbox" id="lightbox" aria-label="Enlarged screenshot">
+      <button
+        type="button"
+        class="lightbox-close"
+        id="lightboxClose"
+        aria-label="Close"
+      >
+        CLOSE ✕
+      </button>
+      <div class="lightbox-scroll"><img id="lightboxImg" src="" alt="" /></div>
+    </dialog>
 
-<script src="js/script.js"></script>
-
-</body>
+    <script src="js/script.js"></script>
+  </body>
 </html>
