@@ -291,7 +291,7 @@
               ><span class="tag">Serverless</span>
             </div>
             <a
-              href="https://new-staff.vercel.app/"
+              href="https://sparkling-pixie-7045bf.netlify.app/"
               class="card-link"
               target="_blank"
               rel="noopener noreferrer"
@@ -748,6 +748,26 @@
       <div class="lightbox-scroll"><img id="lightboxImg" src="" alt="" /></div>
     </dialog>
 
+    <div class="voice-widget" id="voiceWidget" data-state="idle" hidden>
+      <p class="voice-status mono" id="voiceStatus" role="status"></p>
+      <button type="button" class="voice-btn mono" id="voiceBtn">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <rect x="9" y="3" width="6" height="11" rx="3" />
+          <path d="M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8" />
+        </svg>
+        <span id="voiceLabel">Ask AI about my work</span>
+      </button>
+    </div>
+
     <script src="js/script.js"></script>
+    <script type="module" src="js/voice-widget.js"></script>
   </body>
 </html>
