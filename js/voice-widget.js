@@ -1,7 +1,9 @@
 // Voice assistant (Vapi), started from the "Talk to my AI assistant" button in the hero.
 // Use the Vapi PUBLIC key only, never the private key, and restrict it to this site's
 // domain in the Vapi dashboard so nobody else can run calls on your account.
-const VAPI_PUBLIC_KEY = "24968bd6-585a-4756-bb23-7f6c5cb01020";
+// This key only works from saritaryder.space (with or without www), only for
+// this assistant, and with transient assistants turned off.
+const VAPI_PUBLIC_KEY = "afff0aa5-9fb6-45d0-a0a7-b8ba4a34c341";
 const VAPI_ASSISTANT_ID = "5294b96e-59d6-4385-a8c5-5df4b5ff3f8c";
 const VAPI_SDK = "https://esm.sh/@vapi-ai/web@3.0.1";
 
