@@ -48,11 +48,10 @@ npx serve .
 - **Contact form**: the "Email me" button opens a `<dialog>` with name, email and message fields. `script.js` sends the form to [Formspree](https://formspree.io) with `fetch`, then shows a thank-you message, or an error if sending fails. The pop-up closes with the ✕ button, the Escape key or a click outside it.
 - **Voice assistant**: `voice-widget.js` loads the [Vapi](https://vapi.ai) web SDK the first time someone presses "Talk to my AI assistant", then starts a voice call with the assistant. It uses the Vapi **public** key, which is safe to ship in the browser. To limit spam, the browser allows a 3-minute call, a 60-second wait between calls and 3 calls a day. Those limits can be bypassed, so the real limits (call length, usage cap and allowed domains) are also set on the assistant in the Vapi dashboard.
 - **Image fallbacks**: if the photo or a logo file is missing, `script.js` hides it, so the page shows initials or plain text instead of a broken image.
-- **Analytics**: Vercel Web Analytics is loaded from `/_vercel/insights/script.js`.
 
 ## Deployment
 
-The site is hosted on Vercel. Pushing to the `newbranch` branch deploys to production at saritaryder.space. Other branches get preview deployments.
+The site is hosted on Netlify, which deploys it from this GitHub repo with no build step (publish directory `.`). The domain saritaryder.space is registered with Hostinger, and its DNS records point to Netlify.
 
 ## Accessibility
 
