@@ -1,37 +1,42 @@
-# SJ.DEV — Portfolio
+# Sarita-Jo Ryder — Portfolio
 
-A single-page personal portfolio for Sarita-Jo, a career-changing software developer (previously 10+ years in dairy farming) looking for a junior developer role or internship in any industry. Built with plain HTML, CSS and a small amount of vanilla JavaScript. There is no framework, build step or package manager.
+A single-page portfolio for Sarita-Jo Ryder, a full-stack developer in Rotorua, New Zealand, who spent 10+ years in dairy farming before moving into software. It is live at [saritaryder.space](https://www.saritaryder.space).
+
+The site is plain HTML, CSS and a small amount of vanilla JavaScript. There is no framework, build step or package manager.
 
 ## Sections
 
-The page is a one-page layout with anchor navigation:
+The page is one long layout with anchor navigation:
 
-- **Hero** — introduction, call-to-action buttons and a decorative terminal window.
-- **Stats** — a short row of headline figures.
-- **01 / About** — background and a key-facts list.
-- **02 / Stack** — the tools used (JavaScript, React, Node.js, Express, Vite, HTML/CSS, n8n, REST APIs, Git/GitHub, VS Code, Claude Code, Xero API).
-- **03 / Work** — twelve project cards. Ten link to a live site (nine on Vercel, one on Netlify): Belle Ridges, Ken Hunter Steel & Engineering, Waihopai Alpaca Co., Lumen — Beauty Edit, Rotorua Landscaping, Independent Artificial Breeding Technician, Wander South, Wai-O-Tapu Poultry, Rotorua Horse School and Farm Assistant Onboarding (Netlify). The tenth, Invoice Automation, shows a screenshot of its n8n workflow (click to enlarge) and links to its GitHub repo instead of a live site. Ryder Restore is still in progress and has no link yet. Each card's image comes from `assets/screenshots/`.
-- **04 / Contact** — a contact form (sent through [Formspree](https://formspree.io), with an on-page thank-you message), plus email and GitHub buttons.
+- **Hero**: introduction, photo, an "Open to internships & freelance" badge and three buttons: View projects, Get in touch, and Talk to my AI assistant (a voice assistant, see below).
+- **Tech stack**: tools grouped into Frontend, Backend, AI & automation, and Tools, each with its logo.
+- **Featured projects**: six cards, each with a screenshot, a one-line description, the tech used and a link: Farm Assistant Onboarding, Invoice Automation, Ryder Restore, Imperial Cuts, Salt & Stem and Lumen Beauty Edit. A "More sites" strip below links to four more sites.
+- **About**: background in dairy farming and Ryder Restore, plus life outside work.
+- **Experience**: a timeline from dairy farming to the current software development internship.
+- **Contact**: an "Email me" button that opens a contact form in a pop-up, plus GitHub and LinkedIn links.
 
 ## Project structure
 
 ```text
 .
-├── index.html        # Page markup
+├── index.html            # Page markup
 ├── css/
-│   └── styles.css    # All styling (design tokens, layout, responsive rules)
+│   └── styles.css        # All styling: design tokens, layout, responsive rules
 ├── js/
-│   └── script.js     # Mobile nav toggle and contact form submission
+│   ├── script.js         # Mobile menu, image fallbacks, contact pop-up and form
+│   └── voice-widget.js   # Voice assistant button (Vapi)
+├── images/
+│   ├── sarita-jo.jpg     # Profile photo (hero and About)
+│   └── logos/            # Tech stack logos (SVG)
 └── assets/
-    ├── logos/        # aws, github, mission ready, n8n logos
-    └── screenshots/  # Desktop and phone screenshots of past projects
+    └── screenshots/      # Project screenshots used on the cards
 ```
 
 ## Running locally
 
 No install is needed. Open `index.html` in a browser.
 
-To serve it over HTTP instead (optional), run any static file server from the project root, for example:
+The voice assistant and contact form need the page served over HTTP, so for a full test run a static file server from the project root, for example:
 
 ```bash
 npx serve .
@@ -39,10 +44,16 @@ npx serve .
 
 ## How it works
 
-- **Styling** — `css/styles.css` defines colour, spacing, font-size and font-family tokens as CSS custom properties on `:root`, and the rest of the stylesheet uses those tokens. The theme is dark with a cyan accent.
-- **Fonts** — Space Grotesk and Space Mono are loaded from Google Fonts, so the page needs an internet connection to show them. Without it, the system font fallbacks are used.
-- **JavaScript** — `js/script.js` toggles the mobile navigation menu, updates its `aria-expanded` state, and closes the menu when a nav link is clicked. It also submits the contact form to Formspree with `fetch`, shows a thank-you panel on success and an error message on failure.
+- **Styling**: `css/styles.css` defines colours, fonts, font sizes and spacing as CSS custom properties on `:root`, and the rest of the stylesheet uses them. The theme is light with a green accent. Headings use Newsreader and body text uses Inter, both loaded from Google Fonts.
+- **Contact form**: the "Email me" button opens a `<dialog>` with name, email and message fields. `script.js` sends the form to [Formspree](https://formspree.io) with `fetch`, then shows a thank-you message, or an error if sending fails. The pop-up closes with the ✕ button, the Escape key or a click outside it.
+- **Voice assistant**: `voice-widget.js` loads the [Vapi](https://vapi.ai) web SDK the first time someone presses "Talk to my AI assistant", then starts a voice call with the assistant. It uses the Vapi **public** key, which is safe to ship in the browser. To limit spam, the browser allows a 3-minute call, a 60-second wait between calls and 3 calls a day. Those limits can be bypassed, so the real limits (call length, usage cap and allowed domains) are also set on the assistant in the Vapi dashboard.
+- **Image fallbacks**: if the photo or a logo file is missing, `script.js` hides it, so the page shows initials or plain text instead of a broken image.
+- **Analytics**: Vercel Web Analytics is loaded from `/_vercel/insights/script.js`.
 
-## Known gaps
+## Deployment
 
-- Only the desktop screenshots are used. The phone screenshots and the files in `assets/logos/` are not referenced by `index.html`.
+The site is hosted on Vercel. Pushing to the `newbranch` branch deploys to production at saritaryder.space. Other branches get preview deployments.
+
+## Accessibility
+
+The page uses semantic landmarks (`header`, `nav`, `main`, `section`, `footer`), a skip link, visible focus styles, alt text on images and labels on icon-only buttons. Text meets a 4.5:1 contrast ratio, and buttons and links are at least 44px tall for touch.
