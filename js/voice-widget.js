@@ -1,14 +1,10 @@
 // Voice assistant (Vapi), started from the "Talk to my AI assistant" button in the hero.
 // Use the Vapi PUBLIC key only, never the private key, and restrict it to this site's
 // domain in the Vapi dashboard so nobody else can run calls on your account.
-// Both keys only work for this assistant, with transient assistants turned off.
-// The site key only works from saritaryder.space (with or without www).
-// The local key only works from http://localhost:3000, http://localhost:5500
-// and http://127.0.0.1:5500, for testing on this computer.
-const SITE_KEY = "afff0aa5-9fb6-45d0-a0a7-b8ba4a34c341";
-const LOCAL_KEY = "1cb87c90-fff0-422d-88a1-62baf2bf9225";
-const isLocal = ["localhost", "127.0.0.1"].includes(location.hostname);
-const VAPI_PUBLIC_KEY = isLocal ? LOCAL_KEY : SITE_KEY;
+// This key only works from https://saritaryder.space (with or without www), only
+// for this assistant, and with transient assistants turned off. It does not work
+// on localhost or on Netlify preview URLs.
+const VAPI_PUBLIC_KEY = "afff0aa5-9fb6-45d0-a0a7-b8ba4a34c341";
 const VAPI_ASSISTANT_ID = "5294b96e-59d6-4385-a8c5-5df4b5ff3f8c";
 const VAPI_SDK = "https://esm.sh/@vapi-ai/web@3.0.1";
 
