@@ -3,3 +3,7 @@
 *.env
 node_modules/
 .DS_Store
+
+# Local status handoff (not for the live site)
+Portfolio-Status.html
+Portfolio-Status.pdf

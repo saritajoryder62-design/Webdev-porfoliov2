@@ -464,6 +464,22 @@ a:hover { color: var(--text); }
 
 /* ===== Footer ===== */
 .site-footer { border-top: 1px solid var(--border); }
+.footer-sign {
+  padding-top: 56px;
+  text-align: center;
+}
+.footer-sign p { margin: 0; }
+.sign-note {
+  font-family: var(--font-heading);
+  font-size: var(--fs-md);
+  font-style: italic;
+}
+.signature {
+  font-family: "Great Vibes", var(--font-heading);
+  font-size: 3.5rem;
+  line-height: 1.2;
+  color: var(--text);
+}
 .footer-inner {
   display: flex;
   flex-wrap: wrap;
@@ -517,6 +533,8 @@ a:hover { color: var(--text); }
 
   .more-sites { flex-direction: column; align-items: flex-start; }
   .footer-inner { flex-direction: column; }
+  .footer-sign { padding-top: 40px; }
+  .signature { font-size: 2.75rem; }
 }
 
 /* ===== Contact pop-up ===== */
@@ -585,3 +603,15 @@ a:hover { color: var(--text); }
   font-size: var(--fs-lg, 1.5rem);
   margin-bottom: 4px;
 }
+
+/* ===== About quick facts ===== */
+.about-facts {
+  display: grid;
+  gap: 8px;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  font-size: var(--fs-sm);
+}
+.about-facts li { display: grid; grid-template-columns: 110px 1fr; gap: 12px; }
+.about-facts span { color: var(--muted); }
