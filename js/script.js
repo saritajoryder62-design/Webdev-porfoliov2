@@ -5,71 +5,63 @@ const nav = document.getElementById('nav');
 function setMenu(open) {
   nav.classList.toggle('open', open);
   toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-  toggle.textContent = open ? 'close ✕' : 'menu';
+  toggle.textContent = open ? 'Close' : 'Menu';
 }
 toggle.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
 nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
 
-// Terminal background: repeat the lines so the loop never shows a gap, then start it.
-// The CSS only animates this when the visitor has not asked for reduced motion.
-const terminalScroll = document.querySelector('.terminal-scroll');
-const terminalLines = terminalScroll.querySelector('.terminal-lines');
-for (let i = 0; i < 3; i++) {
-  terminalScroll.append(terminalLines.cloneNode(true));
+// Missing images: the photo and tech logos live in /images/ and may not be added yet.
+// If one fails to load, hide it so the page shows initials or plain text, not a broken icon.
+function hideBroken(img) {
+  if (img.dataset.fallback === 'photo') {
+    img.closest('.photo-frame').classList.add('no-photo');
+  }
+  img.remove();
 }
-terminalScroll.classList.add('is-looping');
+document.querySelectorAll('img[data-fallback]').forEach(img => {
+  img.addEventListener('error', () => hideBroken(img));
+  // An image that already failed before this script ran will not fire 'error' again,
+  // so set its src once more to load it again (the browser cache makes this cheap).
+  if (img.complete) img.src = img.src;
+});
 
-// Project filters
-const filterButtons = document.querySelectorAll('.filters button');
-const cards = document.querySelectorAll('.card');
-filterButtons.forEach(btn => btn.addEventListener('click', () => {
-  filterButtons.forEach(b => b.setAttribute('aria-pressed', 'false'));
-  btn.setAttribute('aria-pressed', 'true');
-  const filter = btn.dataset.filter;
-  cards.forEach(card => { card.hidden = filter !== 'all' && card.dataset.cat !== filter; });
-}));
-
-// Lightbox
-const lightbox = document.getElementById('lightbox');
-const lightboxImg = document.getElementById('lightboxImg');
-
-document.querySelectorAll('[data-lightbox]').forEach(btn => btn.addEventListener('click', () => {
-  lightboxImg.src = btn.dataset.lightbox;
-  lightboxImg.alt = btn.dataset.alt || '';
-  lightbox.showModal();
-}));
-document.getElementById('lightboxClose').addEventListener('click', () => lightbox.close());
-
-// closedby="any" closes the dialog on a backdrop click. Safari does not support it yet.
-if (!('closedBy' in HTMLDialogElement.prototype)) {
-  lightbox.addEventListener('click', (e) => {
-    if (e.target !== lightbox) return;
-    const box = lightbox.getBoundingClientRect();
-    const inside = box.top <= e.clientY && e.clientY <= box.bottom
-      && box.left <= e.clientX && e.clientX <= box.right;
-    if (!inside) lightbox.close();
-  });
-}
-
-// Contact form
+// Contact pop-up: "Email me" opens a form in a dialog instead of the visitor's mail app.
+const dialog = document.getElementById('contactDialog');
 const form = document.getElementById('contactForm');
 const submitBtn = document.getElementById('cf-submit');
-const status = document.getElementById('cf-status');
+const formStatus = document.getElementById('cf-status');
 const thanks = document.getElementById('cf-thanks');
 
 function setStatus(text, type) {
-  status.textContent = text;
-  status.className = 'form-status ' + type;
+  formStatus.textContent = text;
+  formStatus.className = 'form-status ' + type;
+}
+
+// Each time the pop-up opens it shows a fresh form, even after a message was sent.
+document.getElementById('contactOpen').addEventListener('click', () => {
+  form.hidden = false;
+  thanks.hidden = true;
+  setStatus('', '');
+  dialog.showModal();
+});
+document.getElementById('contactClose').addEventListener('click', () => dialog.close());
+document.getElementById('cf-done').addEventListener('click', () => dialog.close());
+
+// closedby="any" closes the dialog on a backdrop click. Safari does not support it yet.
+if (!('closedBy' in HTMLDialogElement.prototype)) {
+  dialog.addEventListener('click', (e) => {
+    if (e.target !== dialog) return;
+    const box = dialog.getBoundingClientRect();
+    const inside = box.top <= e.clientY && e.clientY <= box.bottom
+      && box.left <= e.clientX && e.clientX <= box.right;
+    if (!inside) dialog.close();
+  });
 }
 
 form.addEventListener('submit', async (e) => {
   e.preventDefault();
-  if (form.action.includes('YOUR_FORM_ID')) {
-    setStatus('> form not connected yet: add your Formspree form ID', 'err');
-    return;
-  }
   submitBtn.disabled = true;
-  setStatus('> sending...', 'ok');
+  setStatus('Sending…', 'ok');
   try {
     const res = await fetch(form.action, {
       method: 'POST',
@@ -78,12 +70,12 @@ form.addEventListener('submit', async (e) => {
     });
     if (!res.ok) throw new Error('HTTP ' + res.status);
     form.reset();
-    setStatus('', 'ok');
+    setStatus('', '');
     form.hidden = true;
     thanks.hidden = false;
     thanks.focus();
   } catch (err) {
-    setStatus('> send failed. try again or use the email link below.', 'err');
+    setStatus('Message did not send. Try again, or use the email address below.', 'err');
   } finally {
     submitBtn.disabled = false;
   }
