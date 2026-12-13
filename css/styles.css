@@ -615,3 +615,15 @@ a:hover { color: var(--text); }
 }
 .about-facts li { display: grid; grid-template-columns: 110px 1fr; gap: 12px; }
 .about-facts span { color: var(--muted); }
+
+/* ===== How I work (soft skills) ===== */
+.skills-title { margin-top: 40px; }
+.soft-skills { display: flex; flex-wrap: wrap; gap: 8px; }
+.soft-skills li {
+  padding: 4px 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--accent-soft);
+  font-size: var(--fs-sm);
+}
+.skills-note { margin-top: 12px; color: var(--muted); font-size: var(--fs-sm); }
