@@ -431,6 +431,8 @@ a:hover { color: var(--text); }
 }
 .timeline h3 { font-size: var(--fs-base); font-weight: 600; }
 .timeline p { margin: 2px 0 0; color: var(--muted); font-size: var(--fs-sm); }
+.timeline a { color: var(--text); text-decoration-color: var(--border); text-underline-offset: 2px; }
+.timeline a:hover { text-decoration-color: currentColor; }
 
 /* ===== Contact band ===== */
 .contact { background: var(--tint); border-top: 1px solid var(--border); }
