@@ -431,6 +431,8 @@ a:hover { color: var(--text); }
 }
 .timeline h3 { font-size: var(--fs-base); font-weight: 600; }
 .timeline p { margin: 2px 0 0; color: var(--muted); font-size: var(--fs-sm); }
+.timeline a { color: var(--text); text-decoration-color: var(--border); text-underline-offset: 2px; }
+.timeline a:hover { text-decoration-color: currentColor; }
 
 /* ===== Contact band ===== */
 .contact { background: var(--tint); border-top: 1px solid var(--border); }
@@ -615,3 +617,15 @@ a:hover { color: var(--text); }
 }
 .about-facts li { display: grid; grid-template-columns: 110px 1fr; gap: 12px; }
 .about-facts span { color: var(--muted); }
+
+/* ===== How I work (soft skills) ===== */
+.skills-title { margin-top: 40px; }
+.soft-skills { display: flex; flex-wrap: wrap; gap: 8px; }
+.soft-skills li {
+  padding: 4px 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--accent-soft);
+  font-size: var(--fs-sm);
+}
+.skills-note { margin-top: 12px; color: var(--muted); font-size: var(--fs-sm); }
