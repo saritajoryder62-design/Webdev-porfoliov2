@@ -397,6 +397,10 @@ a:hover { color: var(--text); }
   text-decoration-color: var(--border);
 }
 .more-sites a:hover { color: var(--text); text-decoration-color: currentColor; }
+.prototypes { flex-direction: column; align-items: flex-start; padding-block: 20px; }
+.prototypes ul { flex-direction: column; gap: 8px; }
+.prototypes li { font-size: var(--fs-sm); color: var(--muted); }
+.prototypes strong { font-weight: 600; color: var(--text); }
 
 /* ===== About / Experience ===== */
 .columns {

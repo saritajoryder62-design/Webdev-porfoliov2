@@ -8,11 +8,11 @@ The site is plain HTML, CSS and a small amount of vanilla JavaScript. There is n
 
 The page is one long layout with anchor navigation:
 
-- **Hero**: introduction, photo, an "Open to internships & freelance" badge and three buttons: View projects, Get in touch, and Talk to my AI assistant (a voice assistant, see below).
+- **Hero**: introduction, photo, an "Open to junior dev roles & freelance" badge and three buttons: View projects, Get in touch, and Talk to my AI assistant (a voice assistant, see below).
 - **Tech stack**: tools grouped into Frontend, Backend, AI & automation, and Tools, each with its logo.
-- **Featured projects**: six cards, each with a screenshot, a one-line description, the tech used and a link: Farm Assistant Onboarding, Invoice Automation, Ryder Restore, Imperial Cuts, Tina (Insurance Chatbot) and Real Estate Lead Concierge. A "More sites" strip below links to Stillwater Pilates and Ken Hunter Steel.
+- **Featured projects**: six cards, each with a screenshot, a one-line description, the tech used and a link: Ryder Restore, Farm Assistant Onboarding, Invoice Automation, Imperial Cuts, Tina (Insurance Chatbot) and Real Estate Lead Concierge. A "More sites" strip below links to Stillwater Pilates and Ken Hunter Steel, followed by a short list of IoT prototypes.
 - **About**: background in dairy farming and Ryder Restore, plus life outside work.
-- **Experience**: a timeline from dairy farming to the current software development internship, followed by a "How I work" list of soft skills.
+- **Experience**: a timeline from dairy farming to the software development internship (18 January to end of March 2027), followed by a "How I work" list of soft skills.
 - **Contact**: an "Email me" button that opens a contact form in a pop-up, plus GitHub and LinkedIn links.
 
 ## Project structure
